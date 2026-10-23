@@ -17,17 +17,17 @@
     </header>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: July 19, 2026 · <a href="privacy.html">中文</a></p>
+    <p class="updated">Last updated: October 23, 2026 · <a href="privacy.html">中文</a></p>
 
     <div class="summary">
-      <p><strong>In short:</strong> AILY has no servers, no accounts, no analytics, and no ads. The developer does not collect, upload, or store any of your data. Your conversations live only on your iPhone, and your API keys live only in the iOS Keychain. Nothing leaves your device unless you choose to use a cloud API — in which case your messages go directly from your device to the provider you selected.</p>
+      <p>AILY requires no developer account, includes no ads or analytics SDK, and does not route conversations through developer-operated servers. Conversation history stays on your iPhone and API keys stay in the iOS Keychain. When you choose a cloud API, the relevant conversation and attached photos go directly to that provider. Apple handles purchases and restoration; the app verifies Apple's signed purchase records on your device.</p>
     </div>
 
     <h2>1. Who we are</h2>
     <p>AILY ("the App") is a multi-engine AI chat app for iPhone, built by independent developer Zishuo Yang (YZS). This policy explains how the App handles your information.</p>
 
-    <h2>2. We collect no data</h2>
-    <p>The App <strong>collects no personal data whatsoever</strong>: no sign-up or login, no user accounts, no analytics or tracking SDKs, no advertising, and no developer-operated servers of any kind. Nothing you create in the App is ever sent to the developer — the developer has no way to collect or see your data.</p>
+    <h2>2. The developer and data processing</h2>
+    <p>The App does not require a developer account and contains no analytics, tracking or advertising SDK. The Developer operates no server that receives conversations. The App does not send your chat content or API keys to the Developer. Model-download hosts, cloud providers you select, and Apple purchase services process relevant requests under their own policies; this is separate from the Developer receiving your chat content.</p>
 
     <h2>3. What stays on your device</h2>
     <p>The following data is stored only on your iPhone (and may be included in your iOS backups, as controlled by your system settings):</p>
@@ -37,7 +37,7 @@
       <li>Any third-party API endpoints and API keys you enter — <strong>API keys are stored exclusively in the iOS Keychain</strong> and are used only to connect directly to the provider you choose;</li>
       <li>Open-source model files (GGUF format) you download to your device.</li>
     </ul>
-    <p>Deleting conversations in the App, or uninstalling the App, removes this data. Keychain entries are removed when you clear your API keys in the App.</p>
+    <p>You can delete conversation history, manage downloaded models and clear API keys in the App. Uninstalling the App removes its local app container; system backups are managed through your iOS settings. Clear API keys in the App to remove their Keychain entries.</p>
 
     <h2>4. Three chat engines and where your data goes</h2>
     <p>The App offers three kinds of chat engines, each with a different data path:</p>
@@ -54,10 +54,17 @@
     </ul>
 
     <h2>5. Photos</h2>
-    <p>The App uses the iOS system photo picker (PhotosPicker): <strong>the App does not request, and cannot obtain, access to your photo library</strong> — it receives only the specific photos you actively select in the picker. Selected photos are used solely for the current conversation. When you use a cloud API, photos are sent along with your message directly from your device to the provider you selected (see Section 4③); with on-device engines, photos never leave your device.</p>
+    <p>The App uses the iOS system photo picker (PhotosPicker): <strong>the App does not request, and cannot obtain, access to your photo library</strong> — it receives only the specific photos you actively select in the picker. Selected photos are stored locally for the corresponding conversation. When you use a cloud API, photos are sent along with your message directly from your device to the provider you selected (see Section 4③); with on-device engines, photos never leave your device.</p>
 
     <h2>6. Network use</h2>
-    <p>The App connects to the network in exactly two situations: (a) when you actively download a model file, it connects to the official Hugging Face site or the hf-mirror.com mirror; and (b) when you enable a cloud API, it connects directly to the provider endpoint you configured. The App makes no other network requests.</p>
+    <p>The following features use network connections:</p>
+    <ul>
+      <li>Downloading model files connects to Hugging Face or hf-mirror.com. These download requests contain no conversation content.</li>
+      <li>Using a cloud API connects directly to your configured provider endpoint and sends the conversation content and selected photos needed for that request.</li>
+      <li>Apple StoreKit obtains products, prices, introductory-offer eligibility and purchase entitlements, and handles purchases, restoration, renewals and verification. These operations can require internet access. Apple processes purchase and payment information under its own privacy policy.</li>
+    </ul>
+    <p>AILY uses Apple-signed transaction information on-device, such as product identifiers, expiration, revocation status and original app-purchase version, to determine access. It does not upload those records to a developer-operated server. The App does not receive card details or your Apple Account password. An AILY purchase does not include third-party cloud API fees; those are settled separately between you and your provider.</p>
+    <p>Apple Privacy Policy: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
 
     <h2>7. Children's privacy</h2>
     <p>The App is not directed at children under 13 (or the equivalent age of digital consent in your jurisdiction) and does not knowingly collect personal information from children — indeed, it collects no one's personal information. Minors should use the App under the guidance and with the consent of a parent or guardian, who should keep AI-generated content appropriateness in mind and exercise caution before configuring third-party cloud services for a minor.</p>
